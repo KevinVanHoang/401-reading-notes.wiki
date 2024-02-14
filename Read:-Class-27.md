@@ -10,7 +10,12 @@
 ## What are the four main components needed to pull off an attack using PS Empire?
 The four main components needed to pull off an attack using PowerShell Empire are:
 
-    1. The Empire framework itself, which provides the infrastructure and functionality for post-exploitation activities.
-    2. A compromised host with an agent planted on it, allowing control by the attacker.
-    3. Encrypted communication with the command and control server to maintain stealth and evade detection.
-    4. Various exploit modules within the framework for executing specific hacking tasks and achieving objectives.
+    Listener: the listener is a process which listens for a connection from the machine we are attacking. This helps Empire send the loot back to the 
+              attacker’s computer.
+    Stager: A stager is a snippet of code that allows our malicious code to be run via the agent on the compromised host.
+    Agent: An agent is a program that maintains a connection between your computer and the compromised host.
+    Module: These are what execute our malicious commands, which can harvest credentials and escalate our privileges as mentioned above. 
+
+(Source: https://www.hackingarticles.in/hacking-with-empire-powershell-post-exploitation-agent/)
+
+ 
