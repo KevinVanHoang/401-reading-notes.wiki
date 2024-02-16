@@ -1,5 +1,7 @@
 # Readings: Modeling a Web Application
+[Application Threat Modeling](https://owasp.org/www-community/Application_Threat_Modeling)
 
+[A Beginners Guide To The STRIDE Security Threat Model](https://www.ockam.io/learn/blog/introduction_to_STRIDE_security_model)
 
 ## Explain threat modeling using real-world non-technical examples.
 * Home Security: Imagine you're securing your home against potential burglaries. Threat modeling here involves identifying vulnerabilities such as weak locks, unsecured windows, or poorly lit areas. Potential threats could include break-ins or property damage. Countermeasures might include installing better locks, adding security cameras, or joining a neighborhood watch program.
